@@ -18,6 +18,7 @@
 .reception-lead{font-size:clamp(1.02rem,1.55vw,1.22rem);max-width:560px;line-height:1.65;margin-bottom:26px}
 .reception-hero-copy .studio-actions{gap:12px 20px}
 .reception-hero-copy .quiet-link{white-space:normal}
+.reception-call{margin:18px 0 0;font:13px/1.6 var(--mono)}
 .reception-promises{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding:20px 0 0;margin:30px 0 0;border-top:1px solid var(--line);font:11px/1.5 var(--mono);color:var(--muted)}
 .reception-promises li:before{content:'✓';color:var(--blue);margin-right:6px}
 .reception-demo{border:1px solid #26352e;box-shadow:8px 8px 0 #dddfd4;background:#26312b;color:#eef1e8;min-width:0}
