@@ -25,3 +25,45 @@
   section.addEventListener('input', updateEstimate);
   updateEstimate();
 })();
+
+(() => {
+  const scenario = document.querySelector('#reception-scenario');
+  if (!scenario) return;
+  const samples = {
+    hvac: {
+      caller: 'My AC is running, but it’s blowing warm air.',
+      reply: 'I can take down the details. What part of town are you in?',
+      tag: 'Service inquiry',
+      title: 'AC repair request',
+      name: 'Elena · Homeowner',
+      need: 'AC repair in Leon Valley',
+      next: 'Return call in Spanish after 3 pm'
+    },
+    agency: {
+      caller: 'I’m looking for a new insurance policy for my business.',
+      reply: 'Of course. What kind of business do you operate?',
+      tag: 'Consultation inquiry',
+      title: 'Commercial coverage inquiry',
+      name: 'Jordan · Business owner',
+      need: 'Discuss coverage for a retail store',
+      next: 'Return call tomorrow morning'
+    },
+    studio: {
+      caller: 'We spend hours scheduling appointments by phone. Can you automate that?',
+      reply: 'Renatus helps businesses automate scheduling. What do you use to manage appointments today?',
+      tag: 'Qualified inquiry',
+      title: 'Appointment automation',
+      name: 'Alex · Service business',
+      need: 'Calls, scheduling and email reminders',
+      next: 'Prepare an automation consultation'
+    }
+  };
+  scenario.closest('.reception-scenario-control').hidden = false;
+  scenario.addEventListener('change', () => {
+    const sample = samples[scenario.value];
+    if (!sample) return;
+    for (const [key, value] of Object.entries(sample)) {
+      document.getElementById('sample-' + key).textContent = value;
+    }
+  });
+})();
