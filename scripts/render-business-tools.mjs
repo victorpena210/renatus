@@ -4,10 +4,11 @@ import {INDUSTRIES} from '../js/business-industries-data.mjs';
 import {RELATED_RESOURCES} from '../js/business-related-data.mjs';
 export const escapeHtml=value=>String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const e=escapeHtml;
+const RECEPTIONIST_UPDATE=new Set(['web-design-insurance-agencies','web-design-contractors','custom-software-transportation','employee-scheduling-software-development','client-portal-development']);
 const DATE='2026-09-29',BASE='https://renatus.technology';
 const link=(id,text)=>`<a href="/${e(id)}">${e(text)}</a>`;
 function head({id,title,description,noindex=false,type='WebPage'}){
- const modified=id==='website-project-planner'?'2026-10-22':(TOOLS.some(t=>t.id===id)||INDUSTRIES.some(item=>item.id===id)||RELATED_RESOURCES[id])?'2026-10-06':DATE;
+ const modified=RECEPTIONIST_UPDATE.has(id)?'2026-12-28':id==='website-project-planner'?'2026-10-22':(TOOLS.some(t=>t.id===id)||INDUSTRIES.some(item=>item.id===id)||RELATED_RESOURCES[id])?'2026-10-06':DATE;
  const url=`${BASE}/${id}`;
  const graph=[{'@type':type,'@id':url+'#webpage',url,name:title,description,dateModified:modified,inLanguage:'en-US',isPartOf:{'@id':BASE+'/#website'},author:{'@type':'Person',name:'Victor Peña',url:BASE+'/about'},breadcrumb:{'@id':url+'#breadcrumb'}},{'@type':'BreadcrumbList','@id':url+'#breadcrumb',itemListElement:[{'@type':'ListItem',position:1,name:'Home',item:BASE+'/'},{'@type':'ListItem',position:2,name:id==='free-business-tools'?'Free business tools':'Resources',item:BASE+'/free-business-tools'},...(id==='free-business-tools'?[]:[{'@type':'ListItem',position:3,name:title,item:url}])]}];
  if(id==='free-business-tools')graph.push({'@type':'ItemList',name:'Renatus free business tools',itemListElement:ALL_TOOLS.map((t,i)=>({'@type':'ListItem',position:i+1,url:BASE+'/'+t.id,name:t.short}))});

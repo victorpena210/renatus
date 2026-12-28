@@ -12,7 +12,8 @@ export const RELATED_RESOURCES = {
     title: 'Connect the agency website to the next conversation',
     links: [
       ['website-lead-check', 'Website Lead Check', 'Review the path from a coverage question to a useful inquiry and follow-up.'],
-      ['website-project-planner', 'Website Project Planner', 'Define the pages, content, integrations, and ongoing responsibilities for an agency website.']
+      ['website-project-planner', 'Website Project Planner', 'Define the pages, content, integrations, and ongoing responsibilities for an agency website.'],
+      ['ai-receptionist-san-antonio', 'AI receptionist pilot', 'Answer routine calls in English and Spanish and collect inquiry details for your team to follow up.']
     ]
   },
   'web-design-law-firms': {
@@ -27,7 +28,8 @@ export const RELATED_RESOURCES = {
     links: [
       ['website-lead-check', 'Website Lead Check', 'Review whether customers can find the right service and submit an estimate request.'],
       ['website-project-planner', 'Website Project Planner', 'Plan service pages, project photos, inquiry routing, and maintenance before a build.'],
-      ['how-to-explain-your-business-process-to-a-developer', 'Explain your business process to a developer', 'Describe how estimates are assigned and which exceptions need a person’s decision.']
+      ['how-to-explain-your-business-process-to-a-developer', 'Explain your business process to a developer', 'Describe how estimates are assigned and which exceptions need a person’s decision.'],
+      ['ai-receptionist-san-antonio', 'AI receptionist pilot', 'Capture the job, service location, and callback details when you cannot answer the phone.']
     ]
   },
   'web-design-trucking-companies': {
