@@ -10,3 +10,68 @@
 .estimate-inputs :is(input,select) {width:100%;display:block;background:white;color:var(--ink);font:inherit;border:1px solid var(--muted);padding:.6rem;margin:.3rem 0 1rem}
 .estimate-inputs output {white-space:pre-line;color:var(--blue)}
 #estimate[hidden] {display:none}
+
+/* Receptionist service page */
+.reception-hero{padding:clamp(48px,6vw,88px) 0;border-bottom:1px solid var(--line)}
+.reception-hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(28px,5vw,74px);align-items:center}
+.reception-hero-copy h1{font-size:clamp(3.05rem,5.5vw,5.2rem);line-height:1.02;margin:0 0 24px;letter-spacing:-.06em}
+.reception-lead{font-size:clamp(1.02rem,1.55vw,1.22rem);max-width:560px;line-height:1.65;margin-bottom:26px}
+.reception-hero-copy .studio-actions{gap:12px 20px}
+.reception-hero-copy .quiet-link{white-space:normal}
+.reception-promises{list-style:none;display:flex;flex-wrap:wrap;gap:8px 18px;padding:20px 0 0;margin:30px 0 0;border-top:1px solid var(--line);font:11px/1.5 var(--mono);color:var(--muted)}
+.reception-promises li:before{content:'✓';color:var(--blue);margin-right:6px}
+.reception-demo{border:1px solid #26352e;box-shadow:8px 8px 0 #dddfd4;background:#26312b;color:#eef1e8;min-width:0}
+.reception-demo-head{display:flex;align-items:center;gap:9px;background:#1d2621;padding:14px 18px;border-bottom:1px solid #49564e;font:10px/1.4 var(--mono);letter-spacing:.06em}
+.reception-dot{width:8px;height:8px;background:#a6d1b3;display:inline-block;border-radius:50%;flex:none}
+.reception-demo-label{margin-left:auto;color:#cbd5cc}
+.reception-demo-body{padding:clamp(16px,2.3vw,28px)}
+.reception-scenario-control{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:17px}
+.reception-scenario-control[hidden]{display:none}
+.reception-scenario-control label{font:11px var(--mono);color:#d5ddd4}
+.reception-scenario-control select{appearance:auto;background:#35443b;color:#fff;border:1px solid #748378;padding:6px 8px;font:12px Arial,sans-serif;max-width:62%;min-width:0}
+.reception-turn{padding:10px 13px;margin-bottom:10px;background:#3b473f;border:1px solid #4c5a51;max-width:93%;border-radius:3px}
+.reception-turn.assistant-turn{margin-left:auto;background:#e1e9ff;border:1px solid #e1e9ff;color:#253263}
+.reception-turn span{font:10px/1.2 var(--mono);color:#dce5d9;display:block;margin:0 0 5px}
+.reception-turn.assistant-turn span{color:#294ec3}
+.reception-wave{font-style:normal;letter-spacing:-2px;margin-right:8px}
+.reception-demo .reception-turn p{font-size:14px;line-height:1.48;color:inherit;margin:0;overflow-wrap:anywhere}
+.reception-connector{text-align:center;color:#b1c3b2;font-size:18px;line-height:1.3;margin:0 0 8px}
+.reception-brief{background:#fffef9;color:var(--ink);padding:17px 18px;border-top:3px solid var(--blue)}
+.reception-brief-head{display:flex;justify-content:space-between;align-items:center;gap:6px;flex-wrap:wrap;font:10px/1.4 var(--mono);color:var(--blue)}
+.reception-brief-tag{padding:3px 7px;background:#e8efe7;color:#375043}
+.reception-brief h2{font-size:clamp(1.3rem,2vw,1.65rem);margin:9px 0 12px}
+.reception-brief dl{margin:0;font-size:12px;line-height:1.5}
+.reception-brief dl>div{display:grid;grid-template-columns:minmax(85px,.7fr) minmax(0,1.3fr);gap:8px;padding:7px 0;border-top:1px solid #dedfd7}
+.reception-brief dt{color:#6a7067}
+.reception-brief dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.reception-demo-note{font-size:10px;line-height:1.5;color:#c6d0c6;margin:12px 0 0}
+.reception-value{border-bottom:1px solid var(--line);background:#eeeee6}
+.reception-value-grid{display:grid;grid-template-columns:repeat(3,1fr)}
+.reception-value-grid>div{display:flex;flex-direction:column;padding:20px 24px;border-right:1px solid var(--line)}
+.reception-value-grid>div:first-child{padding-left:0}
+.reception-value-grid>div:last-child{border-right:0}
+.reception-value-grid strong{font-size:1.35rem;letter-spacing:-.04em;line-height:1.3}
+.reception-value-grid span{font-size:13px;color:var(--muted)}
+.reception-section{padding:clamp(50px,6vw,86px) 0}
+.reception-section-head{display:grid;grid-template-columns:1.4fr 1fr;gap:clamp(20px,5vw,72px);align-items:end;margin-bottom:32px}
+.reception-section-head h2{margin:0;max-width:700px}
+.reception-section-head>p{margin:0;max-width:420px}
+.reception-steps,.reception-use-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border:1px solid var(--line)}
+.reception-steps article,.reception-use-grid article{padding:clamp(18px,2.5vw,32px);min-width:0;background:#fffef9}
+.reception-steps article+article,.reception-use-grid article+article{border-left:1px solid var(--line)}
+.reception-step-no{font:14px var(--mono);color:var(--blue)}
+.reception-steps h3,.reception-use-grid h3{font-size:1.4rem;margin:15px 0 10px}
+.reception-steps p,.reception-use-grid p{font-size:15px;line-height:1.65;margin:0}
+.reception-policy{margin-top:24px;padding:24px 30px;background:#e7ebf8;border-left:3px solid var(--blue);display:grid;grid-template-columns:1fr 1.4fr;gap:25px;align-items:center}
+.reception-policy h3{margin:0;font-size:1.55rem}
+.reception-policy p{margin:0}
+.reception-policy .eyebrow{margin:0 0 8px}
+.reception-industries{background:#eeeee6}
+.reception-faq-layout{display:grid;grid-template-columns:1fr 1.4fr;gap:40px}
+.reception-faq-layout h2{margin:0}
+.reception-cta{padding:42px 0;background:#e7ebf8;border-bottom:1px solid var(--line)}
+.reception-cta-grid{display:flex;align-items:center;justify-content:space-between;gap:28px;flex-wrap:wrap}
+.reception-cta h2{margin:0 0 10px;font-size:clamp(1.8rem,3vw,2.7rem)}
+.reception-cta p{margin:0}
+@media(max-width:900px){.reception-hero-grid{grid-template-columns:1fr 1fr;gap:28px}.reception-break{display:none}.reception-hero-copy h1{font-size:clamp(2.8rem,5.4vw,4.5rem)}}
+@media(max-width:760px){.reception-hero-grid,.reception-section-head,.reception-faq-layout,.reception-policy{grid-template-columns:1fr}.reception-hero-copy h1{font-size:clamp(3rem,10.8vw,4.5rem)}.reception-break{display:none}.reception-promises{margin-top:24px}.reception-demo{box-shadow:5px 5px 0 #dddfd4}.reception-value-grid>div{padding:15px 9px}.reception-value-grid strong{font-size:1.05rem}.reception-value-grid span{font-size:11px;line-height:1.4}.reception-steps,.reception-use-grid{grid-template-columns:1fr}.reception-steps article+article,.reception-use-grid article+article{border-left:0;border-top:1px solid var(--line)}.reception-policy{padding:20px;gap:10px}.reception-faq-layout{gap:12px}}
