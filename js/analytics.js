@@ -2,7 +2,7 @@
 (function () {
   const PREFIX = 'renatus:accepted-lead:v2:';
   const WINDOW_MS = 10 * 60 * 1000;
-  const trackedForms = new Set(['contact', 'routepulse-early-access', 'website-cost-review']);
+  const trackedForms = new Set(['contact', 'website-cost-review']);
   const sending = new WeakSet();
 
   document.addEventListener('submit', async (event) => {

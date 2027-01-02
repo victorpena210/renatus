@@ -467,21 +467,6 @@ function highlightCurrentPage() {
     );
 
 
-  /*
-   * Is the Shuttle Running is a product, so continue
-   * highlighting Products when somebody is
-   * viewing the Is the Shuttle Running page.
-   */
-  if (
-    ["/is-the-shuttle-running", "/is-the-shuttle-running-operations-platform", "/shuttle-pilot-thank-you"].includes(currentPath)
-  ) {
-
-    currentPath =
-      "/products";
-
-  }
-
-
   document
     .querySelectorAll(
       ".nav-menu"

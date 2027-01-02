@@ -1,19 +1,31 @@
-# Permanent product rebrand redirects. Forced to supersede the fallback HTML.
-/routeflow /is-the-shuttle-running 301!
-/routeflow/ /is-the-shuttle-running 301!
-/routeflow.html /is-the-shuttle-running 301!
-/shuttleflow /is-the-shuttle-running 301!
-/shuttleflow/ /is-the-shuttle-running 301!
-/shuttleflow.html /is-the-shuttle-running 301!
-/routepulse /is-the-shuttle-running 301!
-/routepulse/ /is-the-shuttle-running 301!
-/routepulse.html /is-the-shuttle-running 301!
-/routepulse-shuttle-operations-platform /is-the-shuttle-running-operations-platform 301!
-/routepulse-shuttle-operations-platform/ /is-the-shuttle-running-operations-platform 301!
-/routepulse-shuttle-operations-platform.html /is-the-shuttle-running-operations-platform 301!
-/routePulse-thank-you /shuttle-pilot-thank-you 301!
-/routePulse-thank-you/ /shuttle-pilot-thank-you 301!
-/routePulse-thank-you.html /shuttle-pilot-thank-you 301!
+# Retired product pages. Send old links to the homepage.
+/is-the-shuttle-running / 301!
+/is-the-shuttle-running/ / 301!
+/is-the-shuttle-running.html / 301!
+/is-the-shuttle-running-operations-platform / 301!
+/is-the-shuttle-running-operations-platform/ / 301!
+/is-the-shuttle-running-operations-platform.html / 301!
+/shuttle-pilot-thank-you / 301!
+/shuttle-pilot-thank-you/ / 301!
+/shuttle-pilot-thank-you.html / 301!
+/routeflow / 301!
+/routeflow/ / 301!
+/routeflow.html / 301!
+/shuttleflow / 301!
+/shuttleflow/ / 301!
+/shuttleflow.html / 301!
+/routepulse / 301!
+/routepulse/ / 301!
+/routepulse.html / 301!
+/routepulse-shuttle-operations-platform / 301!
+/routepulse-shuttle-operations-platform/ / 301!
+/routepulse-shuttle-operations-platform.html / 301!
+/routePulse-thank-you / 301!
+/routePulse-thank-you/ / 301!
+/routePulse-thank-you.html / 301!
+/products / 301!
+/products/ / 301!
+/products.html / 301!
 
 # Preserve links to the original TexMediator workflow article.
 /two-party-mediation-payment-workflow /multi-party-mediation-payment-workflow 301!
