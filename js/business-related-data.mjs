@@ -41,7 +41,7 @@ export const RELATED_RESOURCES = {
     title: 'Turn transportation rules into a workable scope',
     links: [
       ['employee-scheduling-software-development', 'Employee scheduling software development', 'Define availability, required coverage, overlapping needs, and manager overrides.'],
-      ['how-to-explain-your-business-process-to-a-developer', 'Explain your business process to a developer', 'Use the shuttle opening-hours example to make rules and exceptions concrete.'],
+      ['how-to-explain-your-business-process-to-a-developer', 'Explain your business process to a developer', 'Use the opening-hours example to make rules and exceptions concrete.'],
       ['web-design-trucking-companies', 'Websites for trucking businesses', 'Plan the customer and recruiting journeys alongside a separately scoped operations system.']
     ]
   },

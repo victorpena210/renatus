@@ -66,8 +66,7 @@ async function main() {
  const consent=page.locator('#business-review-form input[type=checkbox]');if(await consent.count())await consent.first().check();
  await page.locator('#business-review-form button[type=submit]').click();await page.locator('#review-error').waitFor({state:'visible'});assert.equal(await page.locator('#review-name').inputValue(),'Offline Test');assert(posts.length>=1);
  postStatus=200;await page.locator('#business-review-form button[type=submit]').click();await page.waitForURL('**/business-review-thank-you*');assert.match(await page.locator('#confirmation-title').innerText(),/received|thank|request/i);
- await go('is-the-shuttle-running');await page.locator('[data-shuttle-state="paused"]').click();assert.equal(await page.locator('[data-shuttle-state="paused"]').getAttribute('aria-pressed'),'true');
  assert.deepEqual(errors,[],'Uncaught JavaScript errors');assert.deepEqual(missing,[],'Missing local assets');
- await browser.close();console.log(`Passed: ${pages} pages at 4 widths, navigation, approved reviews, contact validation, 13 tool flows, result layout, review failure/retry, shuttle preview. No live submissions.`);
+ await browser.close();console.log(`Passed: ${pages} pages at 4 widths, navigation, approved reviews, contact validation, 13 tool flows, result layout, review failure/retry. No live submissions.`);
 }
 main().catch(e=>{console.error(e);process.exit(1)});
